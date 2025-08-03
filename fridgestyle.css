@@ -1,0 +1,31 @@
+/* Sets the default font for the entire page */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Adds a smooth transition effect to ingredient tags */
+.tag {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Scales up the ingredient tag slightly on hover */
+.tag:hover {
+    transform: scale(1.05);
+}
+
+/* Styles for lists within the recipe output section */
+#recipe-output ul, #recipe-output ol {
+    padding-left: 1.5rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Sets the bullet style for unordered lists */
+#recipe-output ul {
+    list-style-type: disc;
+}
+
+/* Sets the numbering style for ordered lists */
+#recipe-output ol {
+    list-style-type: decimal;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fridge Fiesta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto px-4 py-8 md:py-12 max-w-2xl">
+        
+        <header class="text-center mb-8">
+            <h1 class="text-4xl md:text-5xl font-bold text-amber-600">Fridge Fiesta</h1>
+            <p class="text-lg text-gray-600 mt-2">What leftovers can we turn into a masterpiece?</p>
+        </header>
+
+        <main class="bg-white p-6 md:p-8 rounded-2xl shadow-lg">
+            
+            <div class="flex flex-col sm:flex-row gap-3 mb-4">
+                <input type="text" id="ingredient-input" placeholder="e.g., Chicken, Tomatoes, Rice" class="flex-grow w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 transition">
+                <button id="add-ingredient-btn" class="w-full sm:w-auto bg-amber-500 text-white font-semibold px-6 py-3 rounded-lg hover:bg-amber-600 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 transition duration-300">Add</button>
+            </div>
+
+            <div id="ingredients-list" class="flex flex-wrap gap-2 mb-6 min-h-[40px]">
+                </div>
+            
+            <div class="flex gap-4">
+                <button id="find-recipe-btn" class="flex-1 bg-green-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 transition duration-300 disabled:bg-gray-400">
+                    Find Recipe
+                </button>
+                 <button id="reset-btn" class="bg-red-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-red-600 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 transition duration-300">
+                    Reset
+                </button>
+            </div>
+
+        </main>
+
+        <div id="recipe-container" class="mt-8">
+            <div id="loader" class="text-center hidden">
+                <svg class="animate-spin h-8 w-8 text-amber-500 mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                <p class="mt-2 text-gray-600">Crafting your recipe...</p>
+            </div>
+            
+            <div id="recipe-output" class="bg-white p-6 md:p-8 rounded-2xl shadow-lg hidden">
+                </div>
+        </div>
+    </div>
+ <script src="fridgescript.js"></script>
+ 
+    
+</body>
+</html>
