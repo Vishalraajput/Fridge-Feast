@@ -105,7 +105,7 @@ async function getRecipe() {
     findRecipeBtn.disabled = true;
 
 
-    const apiKey = "AIzaSyCw9twtjUz1zSyKTQfSKHWyRXE0OpbmjqY";
+    const apiKey = Keyid; // Ensure your API key is correctly set here
     const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=${apiKey}`;
 
     const prompt = `Generate a simple recipe using only the following ingredients: ${ingredients.join(', ')}. Also consider common pantry staples like salt, pepper, oil, and water. Please format the response as a valid JSON object with these exact keys: "recipeName" (string), "description" (a short, enticing string), "ingredients" (an array of strings), "instructions" (an array of strings). Do not include any text or markdown formatting like \`\`\`json before or after the JSON object. Just provide the raw JSON.`;
